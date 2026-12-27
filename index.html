@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Piattaforma del fisioterapista</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><b id="brand"></b><nav aria-label="Sezioni"><a href="#pazienti">Pazienti</a><a href="#kit">Kit</a><a href="#soglie">Soglie</a></nav><span>Prototipo dimostrativo, pazienti e dati inventati</span></header>
+<main>
+<section id="paz">
+<div id="lista"><h1 id="tit"></h1><input id="cerca" type="search" placeholder="Cerca un paziente" aria-label="Cerca un paziente"><div id="elenco"></div><button id="nuovo" class="pri" data-a="nuovo" style="width:100%;margin-top:14px">Aggiungi paziente</button><p id="riep" class="mute" style="font-size:14px;margin-top:14px"></p></div>
+<div id="det"></div>
+</section>
+<section id="kit" hidden></section>
+<section id="soglie" hidden></section>
+</main>
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+<div id="toast" role="status" hidden></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
